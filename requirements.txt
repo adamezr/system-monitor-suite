@@ -1,0 +1,14 @@
+# system-monitor-suite/requirements.txt
+# =======================================
+# Python 3.11 / RHEL 8
+#
+# The entire suite runs on Python stdlib alone — psutil is the only
+# third-party dependency.  It is available in the RHEL 8 EPEL repo
+# and via pip.
+#
+# Install:
+#   pip install -r requirements.txt
+#   # or on RHEL 8 with EPEL:
+#   dnf install python3-psutil
+
+psutil>=5.9.0
